@@ -1,0 +1,14 @@
+{
+  "defaults": {
+    "standard": "WCAG2AA",
+    "timeout": 30000,
+    "level": "error",
+    "chromeLaunchConfig": { "args": ["--no-sandbox"] }
+  },
+  "urls": [
+    "http://localhost:3000/",
+    "http://localhost:3000/services",
+    "http://localhost:3000/services/hair-replacement",
+    "http://localhost:3000/contact"
+  ]
+}
